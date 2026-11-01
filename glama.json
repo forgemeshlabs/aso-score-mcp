@@ -1,9 +1,11 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": ["clawdbotworker"],
+  "maintainers": [
+    "clawdbotworker"
+  ],
   "name": "@forgemeshlabs/aso-score-mcp",
   "description": "Free Agent Signal Optimization scanner MCP server. Audits websites for agent discoverability, trust, interoperability, commerce, Google generative AI search, browser-agent UX, and machine-readable readiness signals.",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "license": "MIT",
   "repository": "https://github.com/forgemeshlabs/aso-score-mcp",
   "homepage": "https://github.com/forgemeshlabs/aso-score-mcp#readme",
@@ -14,7 +16,10 @@
   "installation": {
     "npm": {
       "command": "npx",
-      "args": ["-y", "@forgemeshlabs/aso-score-mcp"]
+      "args": [
+        "-y",
+        "@forgemeshlabs/aso-score-mcp"
+      ]
     }
   },
   "tools": [
